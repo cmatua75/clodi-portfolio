@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clodi Matuakanunu – Web Accessibility Specialist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --bg-color: #f3f4f6;
+      --card-bg: #ffffff;
+      --accent: #2563eb;   /* bleu accessible sur fond clair */
+      --accent-dark: #1d4ed8;
+      --text-main: #111827;
+      --text-muted: #4b5563;
+      --border-soft: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+    }
+
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+
+    header .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    header p {
+      margin: 0;
+      color: var(--text-muted);
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      margin-right: 1rem;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    nav a:focus,
+    nav a:hover {
+      text-decoration: underline;
+      color: var(--accent-dark);
+      outline: none;
+    }
+
+    main {
+      padding: 1.5rem 0 2rem;
+    }
+
+    .section-block {
+      background-color: var(--card-bg);
+      border-radius: 0.75rem;
+      border: 1px solid var(--border-soft);
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .section-block h2 {
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+      font-size: 1.4rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.5rem;
+    }
+
+    h3 {
+      margin-top: 1rem;
+      margin-bottom: 0.4rem;
+      font-size: 1.1rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+      margin-top: 0.4rem;
+    }
+
+    .two-columns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 0.75rem;
+    }
+
+    .two-columns > div {
+      flex: 1 1 260px;
+    }
+
+    article + article {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background-color: #e0ecff;
+      color: var(--accent-dark);
+      font-size: 0.8rem;
+      margin-right: 0.35rem;
+      margin-top: 0.25rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-soft);
+      background-color: #ffffff;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      padding: 0.75rem 1rem 1rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:focus,
+    a:hover {
+      color: var(--accent-dark);
+      outline: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="title-block">
+        <h1>Clodi Matuakanunu – Web Accessibility Specialist</h1>
+        <p class="tagline">
+          Illinois, USA · Bilingual: English &amp; French · HTML, CSS, WCAG 2.1 A/AA
+        </p>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section-block">
+      <h2>About Me</h2>
+      <p>
+        I am a Web Accessibility Specialist based in Illinois with strong skills in HTML, CSS, and WCAG 2.1 A/AA
+        compliance. I completed the Web Accessibility Specialist – Certificate of Completion at Joliet Junior College
+        with high grades (two A’s and one B). My passion is to help organizations build websites that are usable and
+        accessible for everyone, including people with disabilities.
+      </p>
+      <p lang="fr">
+        Je suis Web Accessibility Specialist, basé(e) dans l’Illinois, avec de solides compétences en HTML, CSS et
+        conformité WCAG. J’ai complété le certificat <em>Web Accessibility Specialist – Certificate of Completion</em>
+        au Joliet Junior College avec de très bonnes notes (deux A et un B). Ma passion est d’aider les organisations
+        à créer des sites web utilisables et accessibles pour tous.
+      </p>
+      <p>
+        <span class="pill">WCAG 2.1 A/AA</span>
+        <span class="pill">Accessible PDFs</span>
+        <span class="pill">HTML5 &amp; CSS3</span>
+        <span class="pill">Screen Reader Friendly</span>
+      </p>
+    </section>
+
+    <section id="skills" class="section-block">
+      <h2>Skills / Compétences</h2>
+      <div class="two-columns">
+        <div>
+          <h3>Technical Skills</h3>
+          <ul>
+            <li>HTML5 &amp; semantic structure (headings, landmarks, forms, tables)</li>
+            <li>CSS3 (responsive layout, flexbox, basic grid)</li>
+            <li>Web accessibility (WCAG 2.1 A &amp; AA)</li>
+            <li>Accessibility tools: WAVE, Siteimprove, browser dev tools</li>
+            <li>Accessible PDF remediation (Adobe Acrobat Pro)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Soft Skills &amp; Languages</h3>
+          <ul>
+            <li>Writing accessibility reports and checklists</li>
+            <li>Client presentations and summaries</li>
+            <li>Basic UX and user-centered design</li>
+            <li>Bilingual communication: English &amp; French</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-block">
+      <h2>Projects</h2>
+
+      <article>
+        <h3>Hot Topic – Accessibility &amp; WCAG Evaluation</h3>
+        <p>
+          Performed manual and automated accessibility testing on the Hot Topic website (home page and a child page).
+          Identified issues with headings, contrast, focus order, alt text, and form labels. Wrote a WCAG-based report
+          and prepared a client-style PowerPoint presentation with recommendations and ROI considerations.
+        </p>
+      </article>
+
+      <article>
+        <h3>Bird Brains Society – Accessible PDF Remediation</h3>
+        <p>
+          Remediated a PDF to be accessible for screen reader users. Added tags, correct reading order, headings, lists,
+          table headers, and descriptive alt text. Verified accessibility using Acrobat’s accessibility checker and
+          ensured keyboard-only operability where relevant.
+        </p>
+      </article>
+
+      <article>
+        <h3>FamilyGroup Foundation – Accessible Website Concept</h3>
+        <p>
+          Designed and coded an accessible non-profit website concept with proper heading structure, skip links,
+          color contrast, and bilingual content (English/French). Focused on clear navigation, readability, and
+          inclusive language.
+        </p>
+      </article>
+    </section>
+
+    <section id="education" class="section-block">
+      <h2>Education</h2>
+      <p>
+        <strong>Joliet Junior College</strong> – Web Accessibility Specialist, Certificate of Completion (Fall 2025)
+      </p>
+      <ul>
+        <li>CIS 201 – Web &amp; Digital Accessibility: <strong>A</strong></li>
+        <li>CIS 216 – HTML &amp; CSS for Web Design: <strong>A</strong></li>
+        <li>CIS 241 – Web Compliance, UX &amp; WCAG: <strong>B</strong></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section-block">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:cmatua51@stu.jjc.edu">cmatua51@stu.jjc.edu</a><br>
+        Location: Illinois, USA
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Clodi Matuakanunu – Web Accessibility Specialist</p>
+  </footer>
+</body>
+</html>
